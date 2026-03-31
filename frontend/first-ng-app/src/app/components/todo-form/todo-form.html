@@ -1,0 +1,6 @@
+<p>todo-component added!</p>
+<form [formGroup]="todoForm" (ngSubmit)="onSubmit()">
+  <input type="text" placeholder="Add a todo" formControlName="title" />
+
+  <button type="submit" [disabled]="todoForm.invalid">Add</button>
+</form>

@@ -1,5 +1,5 @@
 export interface TodoModel {
-  id: string | number;
+  id: number;
   title: string;
   completed: boolean;
   userId: number;

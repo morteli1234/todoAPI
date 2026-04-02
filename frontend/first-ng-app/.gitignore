@@ -42,3 +42,8 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+#Environment files
+backend/environment.js
+frontend/first-ng-app/src/environments/environment.ts
+frontend/first-ng-app/src/environments/environment.development.ts
